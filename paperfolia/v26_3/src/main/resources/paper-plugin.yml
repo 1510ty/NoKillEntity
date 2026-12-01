@@ -1,0 +1,8 @@
+name: "NoKillEntity"
+version: "${version}"
+main: com.mc1510ty.NoKillEntity.paperfolia.v26_3.Main
+author: "1510ty"
+description: "登録したエンティティのkillをキャンセル"
+api-version: "26.3"
+website: "https://github.com/1510ty/NoKillEntity/"
+folia-supported: true
